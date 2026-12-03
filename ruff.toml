@@ -1,0 +1,9 @@
+# Bản quyền © Thevancorp-1801808400. Bảo lưu mọi quyền.
+# Ứng dụng đọc file do người dùng đưa vào (Word, PowerPoint, PDF có thể hỏng hoặc bị cố ý làm sai).
+# Lỗi bất ngờ khi đọc phải được bắt và báo về giao diện, không làm dừng máy chủ, nên cho phép bắt Exception rộng.
+line-length = 140
+
+[lint]
+ignore = ["BLE001", "S110", "S112", "TRY004", "PLE2502", "SIM115", "RUF012", "UP031", "DTZ011"]
+# TRY004: nơi gọi bắt ValueError nên không đổi sang TypeError; PLE2502: ký tự điều khiển chiều chữ là thứ ứng dụng cần dò;
+# DTZ011: ngày hôm nay theo giờ máy người dùng là đúng ý; SIM115: stdout rỗng của bản .exe phải sống suốt chương trình; RUF012, UP031: để nguyên mã đã chạy ổn

@@ -1,0 +1,4 @@
+# Công cụ chỉ dùng để dựng file .exe, không nằm trong gói chạy và không chạy trên máy người dùng.
+# PyInstaller theo GPLv2 kèm ngoại lệ cho phép phân phối chương trình đã đóng gói theo giấy phép riêng (xem QDKT-007).
+-r ../requirements.txt
+pyinstaller>=6.0
